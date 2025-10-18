@@ -43,7 +43,7 @@
     background-color: #1f2f4a;
 }
 
-
+/* hero con imagen local de fondo */
 .hero {
     background-image: url("../img/hero-background.jpg");
     background-size: cover;
@@ -84,7 +84,7 @@
     background-color: #f4a261;
 }
 
-/* MAIN - secciones rectangulares con imagen */
+/* MAIN - secciones con imagenes */
 .main {
     display: flex;
     flex-direction: column;

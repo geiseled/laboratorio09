@@ -1,0 +1,85 @@
+/* Estructura general con Grid */
+.grid-container {
+    display: grid;
+    grid-template-areas:
+        "header header"
+        "nav nav"
+        "main aside"
+        "footer footer";
+    grid-template-columns: 3fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Areas principales */
+header {
+    grid-area: header;
+    background-color: #283149;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+nav {
+    grid-area: nav;
+    background-color: #404b69;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    grid-area: main;
+    background-color: #f6f6f6;
+    border-radius: 8px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Flex dentro de main */
+.articulos {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+article {
+    background-color: #fff;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    padding: 15px;
+    flex: 1 1 30%;
+    box-sizing: border-box;
+}
+
+aside {
+    grid-area: aside;
+    background-color: #dbedf3;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+footer {
+    grid-area: footer;
+    background-color: #283149;
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    padding: 10px;
+}
